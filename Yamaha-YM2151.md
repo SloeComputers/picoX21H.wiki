@@ -6,24 +6,24 @@
 | 08    | `.XXXX...` | 5 |-| SN  | C2 M2 C1 M1 operator key on/off |
 | 08    | `.....XXX` | 3 |-| CH# | Voice number for key on/off |
 | 09-0E | `........` |||||
-| 0F    | `X.......` | 1 |-| NE | Noise enable |
-| 0F    | `...XXXXX` | 5 |-| NFRQ | Noise frequency |
+| 0F    | `X.......` | 1 |-| NOISE_EN | Noise enable |
+| 0F    | `...XXXXX` | 5 |-| NOISE_FRQ | Noise frequency |
 | 10    | `XXXXXXXX` | 8 |-| CLKA1 | Timer A MS 8 bits |
 | 11    | `......XX` | 2 |-| CLKA2 | Timer A LS 2 bits |
 | 12    | `XXXXXXXX` | 8 |-| CLKB | Timer B |
 | 13    | `........` |||||
-| 14    | `X.......` | 1 |-| CSM | Key-on all on timer A overflow |
-| 14    | `..XX....` | 2 |-| F_RESET | Timer flag reset |
-| 14    | `....XX..` | 2 |-| IRQ_EN | Timer IRQ enable |
-| 14    | `......XX` | 2 |-| LOAD | Start/stop timers |
+| 14    | `X.......` | 1 |-| TIMER_CSM | Key-on all on timer A overflow |
+| 14    | `..XX....` | 2 |-| TIMER_RESET | Timer flag reset |
+| 14    | `....XX..` | 2 |-| TIMER_IRQ_EN | Timer IRQ enable |
+| 14    | `......XX` | 2 |-| TIMER_LOAD | Start/stop timers |
 | 15-17 | `........` |||||
-| 18    | `XXXXXXXX` | 8 |-| LFRQ | LFO frequency |
+| 18    | `XXXXXXXX` | 8 |-| LFO_FRQ | LFO frequency |
 | 19    | `0XXXXXXX` | 8 |-| AMD | Amplitude Modulation Depth |
 | 19    | `1XXXXXXX` | 8 |-| PMD | Pitch Modulation Depth |
 | 1A    | `........` |||||
 | 1B    | `X.......` | 1 |-| CT2 | Control output 2 |
 | 1B    | `.X......` | 1 |-| CT1 | Control output 1 |
-| 1B    | `......XX` | 2 |-| W | LFO waveform |
+| 1B    | `......XX` | 2 |-| LFO_W | LFO waveform |
 | 1C-1F | `........` |||||
 | 20-27 | `XX......` | 2 | 8 | RL | R and L channel enable |
 | 20-27 | `..XXX...` | 3 | 8 | FB | Feedback level |
