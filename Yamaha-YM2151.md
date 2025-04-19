@@ -18,8 +18,8 @@
 | 14    | `......XX` | 2 |-| TIMER_LOAD | Start/stop timers |
 | 15-17 | `........` |||||
 | 18    | `XXXXXXXX` | 8 |-| LFO_FRQ | LFO frequency |
-| 19    | `0XXXXXXX` | 8 |-| AMD | Amplitude Modulation Depth |
-| 19    | `1XXXXXXX` | 8 |-| PMD | Pitch Modulation Depth |
+| 19    | `0XXXXXXX` | 8 |-| LFO_AMD | Amplitude Modulation Depth |
+| 19    | `1XXXXXXX` | 8 |-| LFO_PMD | Pitch Modulation Depth |
 | 1A    | `........` |||||
 | 1B    | `X.......` | 1 |-| CT2 | Control output 2 |
 | 1B    | `.X......` | 1 |-| CT1 | Control output 1 |
