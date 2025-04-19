@@ -22,7 +22,7 @@
 | 19    | `XXXXXXXX` | 8 |-| PMD/AMD | Pitch or Amplitude Modulation Depth |
 | 1A    | `........` |||||
 | 1B    | `X.......` | 1 |-| CT2 | Control output 2 |
-| 1B    | `.X......` | 1 |-| CT1 | COntrol output 1 |
+| 1B    | `.X......` | 1 |-| CT1 | Control output 1 |
 | 1B    | `......XX` | 2 |-| W | LFO waveform |
 | 1C-1F | `........` |||||
 | 20-27 | `XX......` | 2 | 8 | RL | R and L channel enable |
