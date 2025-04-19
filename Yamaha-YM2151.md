@@ -1,4 +1,4 @@
-|Offset|Field|Bits|Dimension|Name|Description|
+|Offset|Field|Bits|Dimension|Parameter|Description|
 |---|---|---|---|---|---|
 | 00    | `........` |||||
 | 01    | `XXXXXXXX` | 8 |-| TEST | D1 is LFO reset |
