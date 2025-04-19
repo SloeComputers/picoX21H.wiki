@@ -8,9 +8,9 @@
 | 09-0E | `........` |||||
 | 0F    | `X.......` | 1 |-| NOISE_EN | Noise enable |
 | 0F    | `...XXXXX` | 5 |-| NOISE_FRQ | Noise frequency |
-| 10    | `XXXXXXXX` | 8 |-| CLKA1 | Timer A MS 8 bits |
-| 11    | `......XX` | 2 |-| CLKA2 | Timer A LS 2 bits |
-| 12    | `XXXXXXXX` | 8 |-| CLKB | Timer B |
+| 10    | `XXXXXXXX` | 8 |-| TIMER_A_MS8 | Timer A MS 8 bits |
+| 11    | `......XX` | 2 |-| TIMER_A_LS2 | Timer A LS 2 bits |
+| 12    | `XXXXXXXX` | 8 |-| TIMER_B | Timer B |
 | 13    | `........` |||||
 | 14    | `X.......` | 1 |-| TIMER_CSM | Key-on all on timer A overflow |
 | 14    | `..XX....` | 2 |-| TIMER_RESET | Timer flag reset |
@@ -23,7 +23,7 @@
 | 1A    | `........` |||||
 | 1B    | `X.......` | 1 |-| CT2 | Control output 2 |
 | 1B    | `.X......` | 1 |-| CT1 | Control output 1 |
-| 1B    | `......XX` | 2 |-| LFO_W | LFO waveform |
+| 1B    | `......XX` | 2 |-| LFO_WAVE | LFO waveform |
 | 1C-1F | `........` |||||
 | 20-27 | `XX......` | 2 | 8 | RL | R and L channel enable |
 | 20-27 | `..XXX...` | 3 | 8 | FB | Feedback level |
@@ -34,12 +34,12 @@
 | 38-3F | `......XX` | 2 | 8 | AMS | Amplitude Modulation Sensitivity |
 | 40-5F | `.XXX....` | 3 | 4 x 8 | DT1    | Detune 1 |
 | 40-5F | `....XXXX` | 4 | 4 x 8 | MUL    | Phase multiply |
-| 60-7F | `.XXXXXXX` | 7 | 4 x 8 | TL     | EG total level |
+| 60-7F | `.XXXXXXX` | 7 | 4 x 8 | EG_TL  | EG total level |
 | 80-9F | `XX......` | 2 | 4 x 8 | KS     | EG Key scaling |
-| 80-9F | `...XXXXX` | 5 | 4 x 8 | AR     | EG attack rate |
+| 80-9F | `...XXXXX` | 5 | 4 x 8 | EG_AR  | EG attack rate |
 | A0-BF | `X.......` | 1 | 4 x 8 | AMS_EN | EG amplitude modulation enable |
-| A0-BF | `...XXXXX` | 5 | 4 x 8 | D1R    | EG first decay rate |
+| A0-BF | `...XXXXX` | 5 | 4 x 8 | EG_D1R | EG first decay rate |
 | C0-DF | `XX......` | 2 | 4 x 8 | DT2    | Detune 2 |
-| C0-DF | `...XXXXX` | 5 | 4 x 8 | D2R    | EG second decay rate |
-| E0-FF | `XXXX....` | 4 | 4 x 8 | D1L    | EG first decay level (3 dB) |
-| E0-FF | `....XXXX` | 4 | 4 x 8 | RR     | EG release rate |
+| C0-DF | `...XXXXX` | 5 | 4 x 8 | EG_D2R | EG second decay rate |
+| E0-FF | `XXXX....` | 4 | 4 x 8 | EG_D1L | EG first decay level (3 dB) |
+| E0-FF | `....XXXX` | 4 | 4 x 8 | EG_RR  | EG release rate |
